@@ -59,6 +59,9 @@
     },
     "@vercel/cli-config": {
       "zod": "4.6.7"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
     }
   }
 }
